@@ -1,25 +1,25 @@
 class Jumar < Formula
   desc "Manage git worktrees by editing them as a text buffer."
   homepage "https://github.com/joshbarrington/jumar"
-  version "0.2.0"
+  version "0.2.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/joshbarrington/jumar/releases/download/v0.2.0/jumar-aarch64-apple-darwin.tar.xz"
-      sha256 "dc80a073da4c4cad70bd439ad62bb35a23b4ec5c92c94f25b267982dbcead72c"
+      url "https://github.com/joshbarrington/jumar/releases/download/v0.2.1/jumar-aarch64-apple-darwin.tar.xz"
+      sha256 "64164c5413e6d3dfff27c0846e8cc36c5640a6e38ab5b2d8ef80b5ec0fb1d085"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/joshbarrington/jumar/releases/download/v0.2.0/jumar-x86_64-apple-darwin.tar.xz"
-      sha256 "1b4ac2fd66c8dc5ca7f236922c84024fe3476cbf256f9a964ab50c9f591ad1be"
+      url "https://github.com/joshbarrington/jumar/releases/download/v0.2.1/jumar-x86_64-apple-darwin.tar.xz"
+      sha256 "31abad2e5071f98816a72de52b742bffe93c5fb7a25d668fd309513aa6f8f1ab"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/joshbarrington/jumar/releases/download/v0.2.0/jumar-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "6ebda816b2d93f70f3871e2c39629dff617ff9351e829e230c4d9fabea618bab"
+      url "https://github.com/joshbarrington/jumar/releases/download/v0.2.1/jumar-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "28dc109b7c4490f3b752f2d5e12d1cd29853ab0a9bbde949fa1e63c1f38ecd56"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/joshbarrington/jumar/releases/download/v0.2.0/jumar-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "7f761a737d6fa59c27d32e934db67122503ae50c1aa8795f59d7427aff0c9388"
+      url "https://github.com/joshbarrington/jumar/releases/download/v0.2.1/jumar-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "d592d3ca368dba7ec6876fa76848b2abd2c2d364aad34e243625685a1856a2ab"
     end
   end
   license "MIT"
